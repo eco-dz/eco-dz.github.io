@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.setaifi.eco",
+      "sha256_cert_fingerprints": [
+        "F1:26:1D:6B:3E:C5:35:74:93:74:AE:94:BE:75:C7:91:F9:E8:0A:C8:F0:51:2D:23:96:D0:E5:F6:C6:92:13:B4"
+      ]
+    }
+  }
+]
